@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hey there, I'm ChadM12186
 
-<!--
-**ChadM12186/ChadM12186** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA engineer · Go & PostgreSQL
 
-Here are some ideas to get you started:
+> I break things, then fix them. | Machine learning engineer • HTML & CSS • native Dutch, fluent Greek • dogs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Quick intro
+
+- 🌱 Learning Arabic and French
+- 🔭 Currently building my dotfiles
+- 📍 Based in Nanjing, China
+
+### Currently
+
+- 📚 Learning Perl and PHP
+- 📍 Around Nanjing, China
+- 🔨 Building a notes app
+
+_Cheers!_
